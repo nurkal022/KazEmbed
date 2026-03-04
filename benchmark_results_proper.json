@@ -1,0 +1,29 @@
+{
+  "kazakh-e5 (Ours)": {
+    "STSB_Spearman": NaN,
+    "STSB_Pearson": NaN,
+    "Retrieval_Hits@1_Hard": 0.72,
+    "Retrieval_Hits@5_Hard": 0.92,
+    "Retrieval_MRR_Hard": 0.80843820861678,
+    "Retrieval_Hits@1_Random": 0.9,
+    "Retrieval_MRR_Random": 0.9405897435897437
+  },
+  "multilingual-e5-base": {
+    "STSB_Spearman": NaN,
+    "STSB_Pearson": NaN,
+    "Retrieval_Hits@1_Hard": 0.75,
+    "Retrieval_Hits@5_Hard": 0.96,
+    "Retrieval_MRR_Hard": 0.8385071428571429,
+    "Retrieval_Hits@1_Random": 0.97,
+    "Retrieval_MRR_Random": 0.98
+  },
+  "paraphrase-multilingual-mpnet": {
+    "STSB_Spearman": NaN,
+    "STSB_Pearson": NaN,
+    "Retrieval_Hits@1_Hard": 0.52,
+    "Retrieval_Hits@5_Hard": 0.82,
+    "Retrieval_MRR_Hard": 0.6427424242424244,
+    "Retrieval_Hits@1_Random": 0.76,
+    "Retrieval_MRR_Random": 0.8367781385281385
+  }
+}

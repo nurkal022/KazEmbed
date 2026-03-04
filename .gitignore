@@ -1,0 +1,50 @@
+# Virtual environment
+venv/
+.venv/
+
+# Model weights and checkpoints (~65GB)
+kazakh-e5-embedding/
+kazakh-e5-v2/
+kazakh-e5-v3/
+kazakh-e5-v4/
+kazakh-e5-v5/
+kazakh-e5-v6/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Datasets (download separately)
+datasetEMBEDING/
+
+# Training logs
+*.log
+
+# Archives
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# wandb
+wandb/
